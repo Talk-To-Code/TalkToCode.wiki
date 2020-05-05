@@ -1,3 +1,5 @@
+
+***
 Here is a list of all the edit commands that you can use to edit your code on the Talk to Code software:
 
 1. **Delete line [line_number]** : Delete a line of code 
@@ -35,3 +37,10 @@ Here is a list of all the edit commands that you can use to edit your code on th
 17. **Paste above/below line [line_num]** : Pastes the recently cut or copy code above or below a reference line
 
 18. **Find [word] and replace with [new_word]** : Find word and replace with new word across the whole document
+
+***
+
+A few things to note while using the edit commands: 
+* Only use the edit commands on lines where you see code, it does not work on blank lines 
+* Commenting a start of any block or function using ** Comment line [line_number] ** will lead to an error since the Abstract Syntax Tree can't parse code that is invalid.
+
